@@ -87,3 +87,16 @@ faz cada parágrafo aparecer em sequência (`--i` × 0,32 s). Fechar faz o camin
 Safari iOS 15+, Chrome/Edge/Firefox atuais, Samsung Internet. Recursos usados com alternativa:
 `IntersectionObserver` (sem ele, tudo aparece de imediato), Web Animations API (sem ela, a carta abre sem a expansão),
 `svh` (com `vh` como reserva), `backdrop-filter` (com prefixo `-webkit-`), propriedades individuais `translate/rotate/scale` (Safari 14.1+).
+
+### `surprise.js` (auxiliar)
+Card com senha de 6 dígitos no fim da tela final. A senha **não** fica escrita no código: o site calcula o SHA-256 do que foi digitado
+(`crypto.subtle`, disponível em HTTPS) e compara com o atributo `data-hash` de `#secret` no `index.html`.
+Para trocar a senha, gere o hash da nova senha e substitua `data-hash`:
+
+```bash
+printf 'NOVASENHA' | sha256sum
+```
+
+Observação: é uma brincadeira, não uma proteção real. Uma senha de 6 números pode ser descoberta por tentativa
+por quem olhar o código, então não use uma senha importante.
+A ilustração fica em `assets/images/surpresa/gelzinho.svg`.

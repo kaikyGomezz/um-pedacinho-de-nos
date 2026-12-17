@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Um gelzinho pequeno, sem marca, cercado de flocos de neve">
+  <defs>
+    <linearGradient id="tube" x1="0" x2="1">
+      <stop offset="0" stop-color="#d9e9f5"/><stop offset=".35" stop-color="#ffffff"/><stop offset=".7" stop-color="#e4f0f8"/><stop offset="1" stop-color="#b9cfe0"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" x2="1">
+      <stop offset="0" stop-color="#5d8fb8"/><stop offset=".35" stop-color="#9cc6e6"/><stop offset=".7" stop-color="#6a9cc4"/><stop offset="1" stop-color="#3f6f98"/>
+    </linearGradient>
+    <linearGradient id="gel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8ecff"/><stop offset="1" stop-color="#8fd0f2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="55%" r="50%">
+      <stop offset="0" stop-color="#bfe6ff" stop-opacity=".55"/><stop offset="1" stop-color="#bfe6ff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="flake" stroke="#cfeaff" stroke-width="2" stroke-linecap="round">
+      <path d="M0-9V9M-7.8-4.5 7.8 4.5M-7.8 4.5 7.8-4.5"/>
+      <path d="M0-9-2.5-6.5M0-9 2.5-6.5M0 9-2.5 6.5M0 9 2.5 6.5" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <circle cx="120" cy="128" r="100" fill="url(#glow)"/>
+  <use href="#flake" transform="translate(42 58) scale(1.1)"/>
+  <use href="#flake" transform="translate(196 72) scale(.8)"/>
+  <use href="#flake" transform="translate(58 182) scale(.7)"/>
+  <use href="#flake" transform="translate(190 176) scale(1.2)"/>
+  <use href="#flake" transform="translate(150 34) scale(.6)"/>
+  <!-- gelzinho (tubo pequeno, sem marca) inclinado -->
+  <g transform="rotate(-28 120 128)">
+    <ellipse cx="120" cy="206" rx="30" ry="6" fill="#0b1324" opacity=".35"/>
+    <!-- corpo -->
+    <rect x="98" y="96" width="44" height="104" rx="9" fill="url(#tube)" stroke="#9fb9cc" stroke-width="1.2"/>
+    <rect x="104" y="104" width="5" height="86" rx="2.5" fill="#fff" opacity=".8"/>
+    <!-- faixa sem marca -->
+    <rect x="98" y="140" width="44" height="20" fill="#cfe5f5" opacity=".7"/>
+    <!-- ponta de gel aparecendo -->
+    <path d="M104 96c0-12 7-20 16-20s16 8 16 20z" fill="url(#gel)" stroke="#8cc3e3" stroke-width="1"/>
+    <path d="M110 88c2-5 5-7 9-8" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".9"/>
+  </g>
+  <!-- tampa ao lado -->
+  <g transform="rotate(18 186 128)">
+    <rect x="168" y="104" width="38" height="44" rx="7" fill="url(#cap)" stroke="#355f84" stroke-width="1.2"/>
+    <rect x="173" y="109" width="4" height="34" rx="2" fill="#fff" opacity=".45"/>
+    <path d="M168 132h38" stroke="#355f84" stroke-opacity=".35"/>
+  </g>
+  <!-- brilhinhos gelados -->
+  <g fill="#ffffff">
+    <circle cx="84" cy="96" r="2"/><circle cx="160" cy="58" r="1.6"/><circle cx="74" cy="140" r="1.4"/><circle cx="208" cy="128" r="1.8"/>
+  </g>
+</svg>
