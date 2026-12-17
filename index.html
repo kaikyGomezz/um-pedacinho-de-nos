@@ -16,9 +16,9 @@
 
   <link rel="preload" href="assets/fonts/eb-garamond-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=5">
-  <link rel="stylesheet" href="css/animations.css?v=5">
-  <link rel="stylesheet" href="css/responsive.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="stylesheet" href="css/animations.css?v=8">
+  <link rel="stylesheet" href="css/responsive.css?v=8">
 </head>
 <body>
 
@@ -425,12 +425,12 @@
         </button>
         <div class="letter__scroll">
           <div class="letter__body">
-            <p class="letter__greeting">Meu amor,</p>
-            <p>Eu queria um jeito de guardar esses três dias num lugar que não se perdesse no meio das fotos do celular. Então fiz este cantinho — um pedacinho de nós — para você abrir sempre que der saudade.</p>
-            <p>Foram só três dias, mas pareceram uma vida inteira cabendo num fim de semana. A estrada com chuva no vidro, as luzes do evento, os carros passando e eu, sinceramente, prestando mais atenção em você do que em qualquer outra coisa. As fotos tortas no espelho, as caretas, o seu bico de sempre, as manhãs sem pressa com você do meu lado.</p>
-            <p>Tem gente que vive esperando os grandes momentos. Eu descobri que o que eu mais gosto são os pequenos: o seu riso no meio da conversa, o jeito que você encosta em mim, o silêncio bom de quando a gente só está junto.</p>
-            <p>Obrigado por cada minuto. Por ser casa, mesmo longe de casa. Por fazer qualquer lugar virar nosso.</p>
-            <p>Se eu pudesse, voltava para esses três dias quantas vezes fosse preciso. Mas, no fundo, o que eu quero mesmo é viver muitos outros com você.</p>
+            <p class="letter__greeting">Amor,</p>
+            <p>Eu vim de longe para te ver. Você foi o principal motivo de eu ter vindo para cá.</p>
+            <p>Você mostrou que, mesmo em um curto período, eu senti uma conexão muito forte com você. E eu quero levar o que a gente tem, e o que há de vir de melhor, pra frente por muito tempo. Na verdade, quero pra sempre.</p>
+            <p>E por mais que eu não seja tão bom com as palavras, eu tento compensar isso com as ações.</p>
+            <p>Quero que você saiba que você se mostrou uma mulher muito perfeita, respeitosa, carinhosa… enfim, o amor da minha vida.</p>
+            <p class="letter__love">Te amo.</p>
             <figure class="letter__photo">
               <img src="assets/images/carta/carta-foto.jpg" width="600" height="450" loading="lazy" alt="Nós dois no carro, a última foto daqueles três dias.">
             </figure>
@@ -463,6 +463,23 @@
         </ul>
 
         <p class="finale__closing reveal">Obrigado por ser o meu pedacinho favorito do mundo.</p>
+
+        <!-- Mensagem de voz do Kaiky (assets/audio/mensagem.m4a) -->
+        <div class="voice reveal" id="voice">
+          <p class="voice__kicker">antes de você ir…</p>
+          <div class="voice__card">
+            <button type="button" class="voice__play" id="voice-play" aria-label="Ouvir minha mensagem" aria-pressed="false">
+              <svg class="voice__icon voice__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              <svg class="voice__icon voice__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+            </button>
+            <div class="voice__body">
+              <p class="voice__title">Aperta aqui pra me ouvir</p>
+              <div class="voice__wave" aria-hidden="true"></div>
+              <p class="voice__time"><span id="voice-current">0:00</span> / <span id="voice-total">0:25</span></p>
+            </div>
+          </div>
+          <audio id="voice-audio" src="assets/audio/mensagem.m4a" preload="none" controls></audio>
+        </div>
 
         <div class="finale__actions reveal">
           <button type="button" class="btn btn--ghost" id="replay-finale">Ver as estrelas de novo</button>
@@ -574,11 +591,12 @@
     </defs>
   </svg>
 
-  <script src="js/animations.js?v=5" defer></script>
-  <script src="js/gallery.js?v=5" defer></script>
-  <script src="js/letter.js?v=5" defer></script>
-  <script src="js/music.js?v=5" defer></script>
-  <script src="js/surprise.js?v=7" defer></script>
-  <script src="js/main.js?v=5" defer></script>
+  <script src="js/animations.js?v=8" defer></script>
+  <script src="js/gallery.js?v=8" defer></script>
+  <script src="js/letter.js?v=8" defer></script>
+  <script src="js/music.js?v=8" defer></script>
+  <script src="js/voice.js?v=8" defer></script>
+  <script src="js/surprise.js?v=8" defer></script>
+  <script src="js/main.js?v=8" defer></script>
 </body>
 </html>

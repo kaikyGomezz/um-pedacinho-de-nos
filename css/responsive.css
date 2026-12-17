@@ -100,3 +100,9 @@
   .music:hover .music__volume { width: 0; padding: 0; }
   .music.is-expanded .music__volume { width: 104px; padding: 0 .7rem 0 .5rem; }
 }
+
+@media (max-width: 600px) {
+  .voice__card { gap: .8rem; padding: .8rem 1rem .8rem .8rem; }
+  .voice__title { font-size: 1.4rem; }
+  .voice__play { width: 52px; height: 52px; }
+}

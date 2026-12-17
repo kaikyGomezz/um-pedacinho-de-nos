@@ -33,6 +33,7 @@ Está pronto para ser publicado no **GitHub Pages**.
 | **Em movimento** | Miniaturas dos vídeos que começam a tocar sozinhas, sem som, quando aparecem na tela; ao tocar, o vídeo abre em um player com controles nativos. A música pausa sozinha enquanto o vídeo toca. |
 | **Uma carta para você** | Envelope fechado com selo de cera. Ao tocar: a aba abre, a folha sai do envelope, se expande na tela e o texto aparece aos poucos. |
 | **Nosso céu (final)** | Céu noturno realista em canvas: milhares de estrelas com profundidade, Via Láctea, estrelas piscando em intensidades diferentes e estrelas cadentes. As fotos surgem uma a uma e corações/emojis caem em cascata, delicadamente. |
+| **Mensagem de voz** | Depois do céu: "Aperta aqui pra me ouvir", player com a forma de onda do áudio (`assets/audio/mensagem.m4a`). A música pausa enquanto a mensagem toca. |
 | **Surpresa com senha** | No fim do céu: card "Clique aqui para dar uma risadinha". Pede a senha do celular do Kaiky (6 dígitos), com a dica escrita no card (depois de 2 erros, aparece uma dica extra); ao acertar, mostra o gelzinho (ilustração sem marca), a frase e flocos de neve caindo. |
 | **Música** | Botão redondo no canto inferior direito (ícone de nota) para tocar/pausar e controle de volume. Começa após o clique em "Entrar". |
 
@@ -210,7 +211,8 @@ Substitua apenas se quiser outra versão (por exemplo, a foto original em maior 
 
 | Arquivo | Onde aparece | Conteúdo atual |
 |---|---|---|
-| `assets/audio/musica.mp3` | Música de fundo | **FALTANDO — adicione a música escolhida** |
+| `assets/audio/musica.mp3` | Música de fundo | "You & Me" (Disclosure, Flume remix) |
+| `assets/audio/mensagem.m4a` | Mensagem de voz no final | Áudio do Kaiky (25 s) |
 | `assets/images/nossa-historia/momento-01.jpg` | História · 1º dia | Espelho (1) |
 | `assets/images/nossa-historia/momento-02.jpg` | História · 1º dia | Espelho (2) |
 | `assets/images/nossa-historia/momento-03.jpg` | História · 1º dia | Painel do carro com chuva (esperando ela entrar, a caminho do evento) |
