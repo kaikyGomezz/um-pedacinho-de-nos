@@ -33,7 +33,7 @@ Está pronto para ser publicado no **GitHub Pages**.
 | **Em movimento** | Miniaturas dos vídeos que começam a tocar sozinhas, sem som, quando aparecem na tela; ao tocar, o vídeo abre em um player com controles nativos. A música pausa sozinha enquanto o vídeo toca. |
 | **Uma carta para você** | Envelope fechado com selo de cera. Ao tocar: a aba abre, a folha sai do envelope, se expande na tela e o texto aparece aos poucos. |
 | **Nosso céu (final)** | Céu noturno realista em canvas: milhares de estrelas com profundidade, Via Láctea, estrelas piscando em intensidades diferentes e estrelas cadentes. As fotos surgem uma a uma e corações/emojis caem em cascata, delicadamente. |
-| **Surpresa com senha** | No fim do céu: card "Clique aqui para dar uma risadinha". Pede uma senha de 6 dígitos; ao acertar, mostra o gelzinho (ilustração sem marca), a frase e flocos de neve caindo. |
+| **Surpresa com senha** | No fim do céu: card "Clique aqui para dar uma risadinha". Pede a senha do celular do Kaiky (6 dígitos), com a dica escrita no card; ao acertar, mostra o gelzinho (ilustração sem marca), a frase e flocos de neve caindo. |
 | **Música** | Botão redondo no canto inferior direito (ícone de nota) para tocar/pausar e controle de volume. Começa após o clique em "Entrar". |
 
 Detalhes de qualidade:

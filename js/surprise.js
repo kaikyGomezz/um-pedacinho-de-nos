@@ -82,7 +82,7 @@
     }
 
     function wrong() {
-      msg.textContent = 'Hmm… não é essa. Tenta de novo 😜';
+      msg.textContent = 'Hmm… não é essa. Lembra da senha do meu celular? 😜';
       root.classList.remove('is-wrong');
       void root.offsetWidth;
       root.classList.add('is-wrong');
