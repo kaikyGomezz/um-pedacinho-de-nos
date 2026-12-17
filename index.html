@@ -16,9 +16,9 @@
 
   <link rel="preload" href="assets/fonts/eb-garamond-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/animations.css?v=3">
+  <link rel="stylesheet" href="css/responsive.css?v=3">
 </head>
 <body>
 
@@ -57,7 +57,7 @@
   <!-- Navegação discreta -->
   <nav class="site-nav" aria-label="Seções">
     <a class="site-nav__brand" href="#abertura" aria-label="Voltar ao início">
-      <svg viewBox="0 0 60 80" aria-hidden="true"><use href="#petal-shape"/></svg>
+      <span class="monogram" aria-hidden="true">K<span class="monogram__amp">&amp;</span>J</span>
     </a>
     <ul class="site-nav__list">
       <li><a href="#historia">Nossa história</a></li>
@@ -108,11 +108,11 @@
         <article class="moment moment--right">
           <figure class="moment__photo moment__photo--tall reveal reveal--page">
             <img src="assets/images/nossa-historia/momento-03.jpg" width="787" height="1400" loading="lazy" decoding="async"
-                 alt="Painel do carro à noite, com chuva no para-brisa e as luzes da cidade.">
+                 alt="Painel do carro à noite, com chuva no para-brisa, enquanto eu esperava você entrar.">
           </figure>
           <div class="moment__text reveal reveal--text">
             <p class="moment__label">A caminho</p>
-            <p>Chuva no vidro, as luzes da cidade passando e a noite só começando. Tudo parecia cena de filme — e você era a melhor parte dela.</p>
+            <p>Eu cheguei, estacionei e fiquei esperando você entrar no carro para irmos ao evento. Chuva no vidro, as luzes da cidade, o coração acelerado — e a melhor parte da noite ainda nem tinha entrado.</p>
           </div>
         </article>
 
@@ -187,22 +187,22 @@
         <article class="moment moment--right">
           <figure class="moment__photo moment__photo--video moment__photo--tall reveal reveal--page">
             <video class="story-clip" src="assets/videos/video-02.mp4" poster="assets/videos/posters/video-02.jpg"
-                   muted loop playsinline controls preload="none" aria-label="Vídeo curto: eu chegando com água e comida."></video>
+                   muted loop playsinline controls preload="none" aria-label="Vídeo curto: eu chegando com água e um docinho."></video>
           </figure>
           <div class="moment__text reveal reveal--text">
             <p class="moment__label">Cuidando de você</p>
-            <p>Eu chegando com água e comida, e você filmando como se fosse um grande acontecimento. Para mim, cuidar de você é.</p>
+            <p>Eu chegando com água e docinho, e você filmando como se fosse um grande acontecimento. Para mim, cuidar de você é.</p>
           </div>
         </article>
 
         <article class="moment moment--left">
           <figure class="moment__photo reveal reveal--page">
             <img src="assets/images/nossa-historia/momento-07.jpg" width="1400" height="788" loading="lazy" decoding="async"
-                 alt="Nós dois deitados, abraçados, sob uma luz baixinha.">
+                 alt="Nós dois deitados e abraçados, pela manhã.">
           </figure>
           <div class="moment__text reveal reveal--text">
             <p class="moment__label">Nosso cantinho</p>
-            <p>A noite chegando, a luz baixinha, o seu braço em volta de mim — e a sensação de que o mundo lá fora podia esperar.</p>
+            <p>Ainda de manhã, sem vontade nenhuma de levantar, o seu braço em volta de mim — e a sensação de que o mundo lá fora podia esperar.</p>
           </div>
         </article>
       </div>
@@ -268,7 +268,7 @@
           </a>
         </li>
         <li class="polaroid reveal" data-category="evento">
-          <a href="assets/images/evento-carros/evento-01.jpg" data-caption="A caminho do evento, com chuva no vidro">
+          <a href="assets/images/evento-carros/evento-01.jpg" data-caption="Esperando você entrar no carro para irmos ao evento">
             <img src="assets/images/evento-carros/evento-01.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Painel do carro à noite com chuva no para-brisa.">
             <span class="polaroid__caption">chuva no vidro</span>
           </a>
@@ -311,7 +311,7 @@
         </li>
         <li class="polaroid reveal" data-category="nos">
           <a href="assets/images/galeria/nos-02.jpg" data-caption="Nosso cantinho">
-            <img src="assets/images/galeria/nos-02.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Nós dois deitados e abraçados, sob luz baixa.">
+            <img src="assets/images/galeria/nos-02.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Nós dois deitados e abraçados, pela manhã.">
             <span class="polaroid__caption">nosso cantinho</span>
           </a>
         </li>
@@ -372,10 +372,10 @@
           </a>
         </li>
         <li class="video-card reveal">
-          <a href="assets/videos/video-02.mp4" data-video data-title="Chegou o lanche">
+          <a href="assets/videos/video-02.mp4" data-video data-title="Chegou o docinho">
             <img src="assets/videos/posters/video-02.jpg" width="540" height="968" loading="lazy" alt="">
             <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <span class="video-card__meta"><strong>Chegou o lanche</strong><span>0:03</span></span>
+            <span class="video-card__meta"><strong>Chegou o docinho</strong><span>0:03</span></span>
           </a>
         </li>
         <li class="video-card reveal">
@@ -458,7 +458,7 @@
           <li class="star-photo"><img src="assets/images/final/final-02.jpg" width="600" height="800" loading="lazy" alt="Você fazendo bico, encostada em mim, no evento."></li>
           <li class="star-photo"><img src="assets/images/final/final-03.jpg" width="600" height="800" loading="lazy" alt="Você de boné no evento de carros."></li>
           <li class="star-photo"><img src="assets/images/final/final-04.jpg" width="450" height="800" loading="lazy" alt="Manhã na cama, juntinhos."></li>
-          <li class="star-photo"><img src="assets/images/final/final-05.jpg" width="800" height="450" loading="lazy" alt="Nós dois deitados, abraçados."></li>
+          <li class="star-photo"><img src="assets/images/final/final-05.jpg" width="800" height="450" loading="lazy" alt="Nós dois deitados e abraçados, pela manhã."></li>
           <li class="star-photo"><img src="assets/images/final/final-06.jpg" width="800" height="600" loading="lazy" alt="Nós dois no carro."></li>
         </ul>
 
@@ -542,10 +542,10 @@
     </defs>
   </svg>
 
-  <script src="js/animations.js" defer></script>
-  <script src="js/gallery.js" defer></script>
-  <script src="js/letter.js" defer></script>
-  <script src="js/music.js" defer></script>
-  <script src="js/main.js" defer></script>
+  <script src="js/animations.js?v=3" defer></script>
+  <script src="js/gallery.js?v=3" defer></script>
+  <script src="js/letter.js?v=3" defer></script>
+  <script src="js/music.js?v=3" defer></script>
+  <script src="js/main.js?v=3" defer></script>
 </body>
 </html>

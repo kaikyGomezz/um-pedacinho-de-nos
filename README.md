@@ -211,16 +211,16 @@ Substitua apenas se quiser outra versão (por exemplo, a foto original em maior 
 | `assets/audio/musica.mp3` | Música de fundo | **FALTANDO — adicione a música escolhida** |
 | `assets/images/nossa-historia/momento-01.jpg` | História · 1º dia | Espelho (1) |
 | `assets/images/nossa-historia/momento-02.jpg` | História · 1º dia | Espelho (2) |
-| `assets/images/nossa-historia/momento-03.jpg` | História · 1º dia | Painel do carro com chuva |
+| `assets/images/nossa-historia/momento-03.jpg` | História · 1º dia | Painel do carro com chuva (esperando ela entrar, a caminho do evento) |
 | `assets/images/nossa-historia/momento-04.jpg` | História · 1º dia | Selfie no evento (parede rosada) |
 | `assets/images/nossa-historia/momento-05.jpg` | História · 1º dia | Ela de boné, globos espelhados |
 | `video-03`, `05`, `06`, `04`, `07` | História · 1º dia (fita de vídeos do evento) | Vídeos do evento de carros |
 | `assets/images/nossa-historia/momento-06.jpg` | História · 2º dia | Manhã na cama |
-| `assets/videos/video-02.mp4` | História · 2º dia | Chegando com água e comida |
-| `assets/images/nossa-historia/momento-07.jpg` | História · 2º dia | Deitados, luz baixa |
+| `assets/videos/video-02.mp4` | História · 2º dia | Chegando com água e docinho |
+| `assets/images/nossa-historia/momento-07.jpg` | História · 2º dia | Deitados e abraçados, pela manhã |
 | `assets/videos/video-01.mp4` | História · 3º dia | Deitado no ombro dela |
 | `assets/images/nossa-historia/momento-08.jpg` | História · 3º dia (última) | Selfie no carro |
-| `assets/images/galeria/nos-01.jpg` … `nos-05.jpg` | Galeria · Nós dois | Carro, cama (luz baixa), cama (manhã), espelho 1, espelho 2 (exibidas em ordem cronológica) |
+| `assets/images/galeria/nos-01.jpg` … `nos-05.jpg` | Galeria · Nós dois | Carro, cama (manhã, abraçados), cama (manhã), espelho 1, espelho 2 (exibidas em ordem cronológica) |
 | `assets/images/evento-carros/evento-01.jpg` … `evento-03.jpg` | Galeria · Evento | Painel com chuva, selfie no evento, boné e globos |
 | `assets/images/evento-carros/evento-04.jpg` … `evento-06.jpg` | Galeria · Evento | Quadros extraídos dos vídeos do evento (ela na arquibancada, a pista, ela com as luzes) |
 | `assets/images/carta/carta-foto.jpg` | Polaroid no fim da carta | Selfie no carro |

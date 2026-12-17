@@ -48,8 +48,18 @@
 
     clips.forEach(function (video) {
       video.removeAttribute('controls');
+      video.controls = false;
       video.muted = true;
       video.setAttribute('muted', '');
+      video.setAttribute('disablepictureinpicture', '');
+      video.setAttribute('disableremoteplayback', '');
+      // tocar no vídeo pausa/continua, sem mostrar a barra de controles
+      video.addEventListener('click', function () {
+        if (video.paused) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
+        else video.pause();
+      });
+      // garante que os controles não voltem (alguns navegadores os reativam)
+      video.addEventListener('play', function () { if (video.controls) video.controls = false; });
     });
 
     var io = new IntersectionObserver(function (entries) {
@@ -58,7 +68,7 @@
         if (entry.isIntersecting) {
           if (v.preload !== 'auto') v.preload = 'auto';
           var p = v.play();
-          if (p && p.catch) p.catch(function () { v.setAttribute('controls', ''); });
+          if (p && p.catch) p.catch(function () { /* ex.: modo economia de energia — tocar no vídeo inicia */ });
         } else {
           v.pause();
         }
