@@ -81,8 +81,12 @@
       closeBtn.focus({ preventScroll: true });
     }
 
+    var misses = 0;
     function wrong() {
-      msg.textContent = 'Hmm… não é essa. Lembra da senha do meu celular? 😜';
+      misses++;
+      msg.textContent = misses >= 2
+        ? 'Dica: é o número mais redondinho que existe… repetido 6 vezes 😏'
+        : 'Hmm… não é essa. Lembra da senha do meu celular? 😜';
       root.classList.remove('is-wrong');
       void root.offsetWidth;
       root.classList.add('is-wrong');
