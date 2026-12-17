@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Arquivos originais/brutos (não publique — use as versões otimizadas)
+originais/
+**/*.mov
+**/*.MOV
+**/*.HEIC
+**/*.heic
+
+# Dependências e temporários
+node_modules/
+*.log
+.env
+.env.*

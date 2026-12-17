@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Um pedacinho de nós</title>
+  <meta name="description" content="Três dias que ficaram na minha memória.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14100e">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <!-- Marca que o JavaScript está ativo. Sem JS, todo o conteúdo continua visível. -->
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <link rel="preload" href="assets/fonts/eb-garamond-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#historia">Pular para o conteúdo</a>
+
+  <!-- =========================================================
+       1. TELA DE ABERTURA
+       ========================================================= -->
+  <header id="abertura" class="intro" aria-label="Abertura">
+    <div class="intro__light" aria-hidden="true"></div>
+    <div class="intro__grain" aria-hidden="true"></div>
+
+    <!-- Pétalas que atravessam a tela -->
+    <div class="intro__petals" aria-hidden="true">
+      <svg class="petal petal--1" viewBox="0 0 60 80"><use href="#petal-shape"/></svg>
+      <svg class="petal petal--2" viewBox="0 0 60 80"><use href="#petal-shape"/></svg>
+      <svg class="petal petal--3" viewBox="0 0 60 80"><use href="#petal-shape"/></svg>
+    </div>
+
+    <div class="intro__content">
+      <p class="intro__eyebrow">para você</p>
+      <h1 class="intro__title">
+        <span class="intro__word">Um</span>
+        <span class="intro__word">pedacinho</span>
+        <span class="intro__word">de</span>
+        <span class="intro__word intro__word--accent">nós</span>
+      </h1>
+      <p class="intro__phrase">Algumas lembranças cabem numa foto.<br>Outras, só no coração.</p>
+      <a class="btn btn--intro" id="enter-btn" href="#historia">
+        <span>Entrar na nossa história</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Navegação discreta -->
+  <nav class="site-nav" aria-label="Seções">
+    <a class="site-nav__brand" href="#abertura" aria-label="Voltar ao início">
+      <svg viewBox="0 0 60 80" aria-hidden="true"><use href="#petal-shape"/></svg>
+    </a>
+    <ul class="site-nav__list">
+      <li><a href="#historia">Nossa história</a></li>
+      <li><a href="#fotos">Fotos</a></li>
+      <li><a href="#videos">Vídeos</a></li>
+      <li><a href="#carta">Carta</a></li>
+      <li><a href="#final">Nosso céu</a></li>
+    </ul>
+    <span class="site-nav__progress" aria-hidden="true"></span>
+  </nav>
+
+  <main id="conteudo">
+
+    <!-- =========================================================
+         2. NOSSA HISTÓRIA
+         Ordem cronológica. Para trocar uma foto, substitua o arquivo
+         em assets/images/nossa-historia/ mantendo o mesmo nome.
+         ========================================================= -->
+    <section id="historia" class="section story" aria-labelledby="historia-titulo">
+      <div class="section__head reveal">
+        <p class="section__kicker">capítulo um</p>
+        <h2 id="historia-titulo" class="section__title">Nossa história</h2>
+        <p class="section__subtitle">Três dias que ficaram na minha memória.</p>
+        <span class="divider" aria-hidden="true"></span>
+      </div>
+
+      <!-- ——— Primeiro dia ——— -->
+      <div class="story__day">
+        <h3 class="story__day-title reveal"><span>I</span> Primeiro dia</h3>
+
+        <article class="moment moment--left">
+          <figure class="moment__photo reveal reveal--page">
+            <img src="assets/images/nossa-historia/momento-01.jpg" width="1400" height="1050" loading="lazy" decoding="async"
+                 alt="Nós dois no carro, à noite, fazendo bico de beijo para a câmera.">
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">O começo</p>
+            <p>Você do meu lado no carro, aquele bico de beijo para a câmera, e eu já sabia que aquele fim de semana ia ser diferente de todos os outros.</p>
+          </div>
+        </article>
+
+        <article class="moment moment--right">
+          <figure class="moment__photo reveal reveal--page">
+            <img src="assets/images/nossa-historia/momento-02.jpg" width="1400" height="788" loading="lazy" decoding="async"
+                 alt="Nós dois deitados, abraçados, sob uma luz baixinha.">
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">Nosso cantinho</p>
+            <p>A primeira noite, a luz baixinha, o seu braço em volta de mim — e a sensação de que o mundo lá fora podia esperar.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- ——— Segundo dia ——— -->
+      <div class="story__day">
+        <h3 class="story__day-title reveal"><span>II</span> Segundo dia</h3>
+
+        <article class="moment moment--left">
+          <figure class="moment__photo moment__photo--tall reveal reveal--page">
+            <img src="assets/images/nossa-historia/momento-03.jpg" width="787" height="1400" loading="lazy" decoding="async"
+                 alt="Manhã na cama, você deitada em mim, de óculos, fazendo careta.">
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">Bom dia</p>
+            <p>Acordar sem pressa nenhuma, com você deitada em mim e a luz da manhã entrando pela cortina. Eu poderia viver nesse minuto.</p>
+          </div>
+        </article>
+
+        <article class="moment moment--pair">
+          <div class="moment__pair">
+            <figure class="moment__photo moment__photo--tall reveal reveal--page">
+              <img src="assets/images/nossa-historia/momento-04.jpg" width="787" height="1400" loading="lazy" decoding="async"
+                   alt="Foto no espelho do banheiro, nós dois abraçados, vestidos de preto.">
+            </figure>
+            <figure class="moment__photo moment__photo--tall reveal reveal--page reveal--delay">
+              <img src="assets/images/nossa-historia/momento-05.jpg" width="787" height="1400" loading="lazy" decoding="async"
+                   alt="Outra foto no espelho, eu te beijando enquanto você mostra a língua.">
+            </figure>
+          </div>
+          <div class="moment__text moment__text--center reveal reveal--text">
+            <p class="moment__label">Antes de sair</p>
+            <p>Abraçados na frente do espelho, tentando a foto perfeita… e é claro que precisou de mais uma. Do jeitinho que é a gente.</p>
+          </div>
+        </article>
+
+        <article class="moment moment--right">
+          <figure class="moment__photo moment__photo--tall reveal reveal--page">
+            <img src="assets/images/nossa-historia/momento-06.jpg" width="787" height="1400" loading="lazy" decoding="async"
+                 alt="Painel do carro à noite, com chuva no para-brisa e as luzes da cidade.">
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">A caminho</p>
+            <p>Chuva no vidro, as luzes da cidade passando e a noite só começando. Tudo parecia cena de filme — e você era a melhor parte dela.</p>
+          </div>
+        </article>
+
+        <article class="moment moment--left">
+          <figure class="moment__photo reveal reveal--page">
+            <img src="assets/images/nossa-historia/momento-07.jpg" width="1050" height="1400" loading="lazy" decoding="async"
+                 alt="Você encostada em mim, fazendo bico, durante o evento.">
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">No meio da noite</p>
+            <p>No meio do barulho e das luzes, você encostada em mim com aquele bico de sempre. Era ali que eu queria estar.</p>
+          </div>
+        </article>
+
+        <article class="moment moment--right">
+          <figure class="moment__photo reveal reveal--page">
+            <img src="assets/images/nossa-historia/momento-08.jpg" width="1050" height="1400" loading="lazy" decoding="async"
+                 alt="Você de boné, com luzes e globos espelhados ao fundo, no evento de carros.">
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">Luzes e motores</p>
+            <p>O evento de carros, a pista molhada, os motores roncando… e eu reparando em você usando o meu boné.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- ——— Terceiro dia ——— -->
+      <div class="story__day">
+        <h3 class="story__day-title reveal"><span>III</span> Terceiro dia</h3>
+
+        <article class="moment moment--left">
+          <figure class="moment__photo moment__photo--video moment__photo--tall reveal reveal--page">
+            <video class="story-clip" src="assets/videos/video-02.mp4" poster="assets/videos/posters/video-02.jpg"
+                   muted loop playsinline controls preload="none" aria-label="Vídeo curto: eu chegando com água e comida."></video>
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">Cuidando de você</p>
+            <p>Eu chegando com água e comida, e você filmando como se fosse um grande acontecimento. Para mim, cuidar de você é.</p>
+          </div>
+        </article>
+
+        <article class="moment moment--right">
+          <figure class="moment__photo moment__photo--video moment__photo--tall reveal reveal--page">
+            <video class="story-clip" src="assets/videos/video-01.mp4" poster="assets/videos/posters/video-01.jpg"
+                   muted loop playsinline controls preload="none" aria-label="Vídeo curto: eu deitado no seu ombro."></video>
+          </figure>
+          <div class="moment__text reveal reveal--text">
+            <p class="moment__label">Devagarinho</p>
+            <p>O último dia foi assim: devagar, encostado em você, querendo segurar o tempo com as mãos para ele não passar.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. CANTINHO DAS FOTOS
+         Cada foto é um link para a imagem grande. O JavaScript
+         transforma os links em um visualizador com navegação.
+         ========================================================= -->
+    <section id="fotos" class="section gallery" aria-labelledby="fotos-titulo">
+      <div class="section__head reveal">
+        <p class="section__kicker">capítulo dois</p>
+        <h2 id="fotos-titulo" class="section__title">Cantinho das fotos</h2>
+        <p class="section__subtitle">Os nossos retratos favoritos, guardados como num álbum.</p>
+        <span class="divider" aria-hidden="true"></span>
+      </div>
+
+      <div class="gallery__filters" role="group" aria-label="Filtrar fotos">
+        <button type="button" class="chip is-active" data-filter="todas" aria-pressed="true">Todas</button>
+        <button type="button" class="chip" data-filter="nos" aria-pressed="false">Nós dois</button>
+        <button type="button" class="chip" data-filter="evento" aria-pressed="false">Evento de carros</button>
+      </div>
+
+      <ul class="gallery__grid">
+        <li class="polaroid reveal" data-category="nos">
+          <a href="assets/images/galeria/nos-01.jpg" data-caption="No carro, antes de tudo começar">
+            <img src="assets/images/galeria/nos-01.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Nós dois no carro, fazendo bico de beijo.">
+            <span class="polaroid__caption">antes de tudo começar</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="nos">
+          <a href="assets/images/galeria/nos-02.jpg" data-caption="Nosso cantinho">
+            <img src="assets/images/galeria/nos-02.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Nós dois deitados e abraçados, sob luz baixa.">
+            <span class="polaroid__caption">nosso cantinho</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="evento">
+          <a href="assets/images/evento-carros/evento-01.jpg" data-caption="A caminho do evento, com chuva no vidro">
+            <img src="assets/images/evento-carros/evento-01.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Painel do carro à noite com chuva no para-brisa.">
+            <span class="polaroid__caption">chuva no vidro</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="nos">
+          <a href="assets/images/galeria/nos-03.jpg" data-caption="Bom dia, sem pressa">
+            <img src="assets/images/galeria/nos-03.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Manhã na cama, você deitada em mim.">
+            <span class="polaroid__caption">bom dia</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="evento">
+          <a href="assets/images/evento-carros/evento-02.jpg" data-caption="No meio da noite">
+            <img src="assets/images/evento-carros/evento-02.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Você encostada em mim, fazendo bico.">
+            <span class="polaroid__caption">no meio da noite</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="nos">
+          <a href="assets/images/galeria/nos-04.jpg" data-caption="Abraçados no espelho">
+            <img src="assets/images/galeria/nos-04.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Nós dois abraçados, foto no espelho.">
+            <span class="polaroid__caption">no espelho</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="evento">
+          <a href="assets/images/evento-carros/evento-03.jpg" data-caption="Luzes, globos espelhados e o meu boné">
+            <img src="assets/images/evento-carros/evento-03.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Você de boné, com luzes e globos espelhados ao fundo.">
+            <span class="polaroid__caption">o meu boné</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="evento">
+          <a href="assets/images/evento-carros/evento-04.jpg" data-caption="Você na beira da pista">
+            <img src="assets/images/evento-carros/evento-04.jpg" width="1197" height="1600" loading="lazy" decoding="async" alt="Você na arquibancada do evento de carros, segurando um copo.">
+            <span class="polaroid__caption">na beira da pista</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="nos">
+          <a href="assets/images/galeria/nos-05.jpg" data-caption="Mais uma, do nosso jeitinho">
+            <img src="assets/images/galeria/nos-05.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Foto no espelho, eu te beijando enquanto você mostra a língua.">
+            <span class="polaroid__caption">do nosso jeitinho</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="evento">
+          <a href="assets/images/evento-carros/evento-05.jpg" data-caption="A pista iluminada">
+            <img src="assets/images/evento-carros/evento-05.jpg" width="1203" height="1600" loading="lazy" decoding="async" alt="Pista do evento à noite, com um carro passando e o público na grade.">
+            <span class="polaroid__caption">a pista iluminada</span>
+          </a>
+        </li>
+        <li class="polaroid reveal" data-category="evento">
+          <a href="assets/images/evento-carros/evento-06.jpg" data-caption="Você, no meio das luzes">
+            <img src="assets/images/evento-carros/evento-06.jpg" width="1203" height="1600" loading="lazy" decoding="async" alt="Você sorrindo de leve, com as luzes do evento ao fundo.">
+            <span class="polaroid__caption">no meio das luzes</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- =========================================================
+         4. VÍDEOS
+         ========================================================= -->
+    <section id="videos" class="section videos" aria-labelledby="videos-titulo">
+      <div class="section__head reveal">
+        <p class="section__kicker">capítulo três</p>
+        <h2 id="videos-titulo" class="section__title">Em movimento</h2>
+        <p class="section__subtitle">Os pedacinhos daquele fim de semana que não cabiam numa foto.</p>
+        <span class="divider" aria-hidden="true"></span>
+      </div>
+
+      <ul class="videos__grid">
+        <li class="video-card reveal">
+          <a href="assets/videos/video-01.mp4" data-video data-title="Devagarinho">
+            <img src="assets/videos/posters/video-01.jpg" width="540" height="958" loading="lazy" alt="">
+            <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="video-card__meta"><strong>Devagarinho</strong><span>0:12</span></span>
+          </a>
+        </li>
+        <li class="video-card reveal">
+          <a href="assets/videos/video-02.mp4" data-video data-title="Chegou o lanche">
+            <img src="assets/videos/posters/video-02.jpg" width="540" height="968" loading="lazy" alt="">
+            <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="video-card__meta"><strong>Chegou o lanche</strong><span>0:03</span></span>
+          </a>
+        </li>
+        <li class="video-card reveal">
+          <a href="assets/videos/video-03.mp4" data-video data-title="Nós dois, no meio da noite">
+            <img src="assets/videos/posters/video-03.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="video-card__meta"><strong>Nós dois, no meio da noite</strong><span>0:09</span></span>
+          </a>
+        </li>
+        <li class="video-card reveal">
+          <a href="assets/videos/video-04.mp4" data-video data-title="Os carros passando">
+            <img src="assets/videos/posters/video-04.jpg" width="540" height="718" loading="lazy" alt="">
+            <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="video-card__meta"><strong>Os carros passando</strong><span>0:03</span></span>
+          </a>
+        </li>
+        <li class="video-card reveal">
+          <a href="assets/videos/video-05.mp4" data-video data-title="Você no evento">
+            <img src="assets/videos/posters/video-05.jpg" width="540" height="722" loading="lazy" alt="">
+            <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="video-card__meta"><strong>Você no evento</strong><span>0:03</span></span>
+          </a>
+        </li>
+        <li class="video-card reveal">
+          <a href="assets/videos/video-06.mp4" data-video data-title="A pista iluminada">
+            <img src="assets/videos/posters/video-06.jpg" width="540" height="718" loading="lazy" alt="">
+            <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="video-card__meta"><strong>A pista iluminada</strong><span>0:09</span></span>
+          </a>
+        </li>
+        <li class="video-card reveal">
+          <a href="assets/videos/video-07.mp4" data-video data-title="Luzes e risadas">
+            <img src="assets/videos/posters/video-07.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="video-card__meta"><strong>Luzes e risadas</strong><span>0:14</span></span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- =========================================================
+         5. UMA CARTA PARA VOCÊ
+         O texto da carta fica em .letter__body (abaixo). Sem
+         JavaScript, a carta aparece aberta normalmente.
+         ========================================================= -->
+    <section id="carta" class="section letter-section" aria-labelledby="carta-titulo">
+      <div class="section__head reveal">
+        <p class="section__kicker">capítulo quatro</p>
+        <h2 id="carta-titulo" class="section__title">Uma carta para você</h2>
+        <p class="section__subtitle">Toque no envelope para abrir.</p>
+        <span class="divider" aria-hidden="true"></span>
+      </div>
+
+      <div class="envelope-stage reveal">
+        <button type="button" class="envelope" id="envelope" aria-controls="letter" aria-expanded="false">
+          <span class="visually-hidden">Abrir a carta</span>
+          <span class="envelope__back" aria-hidden="true"></span>
+          <span class="envelope__paper" aria-hidden="true">
+            <span class="envelope__paper-line"></span>
+            <span class="envelope__paper-line"></span>
+            <span class="envelope__paper-line envelope__paper-line--short"></span>
+          </span>
+          <span class="envelope__pocket" aria-hidden="true"></span>
+          <span class="envelope__flap" aria-hidden="true"></span>
+          <span class="envelope__seal" aria-hidden="true">K</span>
+        </button>
+        <p class="envelope-hint" aria-hidden="true">para você, com todo o meu carinho</p>
+      </div>
+
+      <div class="letter-overlay" id="letter-overlay" hidden></div>
+
+      <article class="letter" id="letter" aria-label="Carta" tabindex="-1">
+        <button type="button" class="letter__close" aria-label="Fechar a carta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="letter__scroll">
+          <div class="letter__body">
+            <p class="letter__greeting">Meu amor,</p>
+            <p>Eu queria um jeito de guardar esses três dias num lugar que não se perdesse no meio das fotos do celular. Então fiz este cantinho — um pedacinho de nós — para você abrir sempre que der saudade.</p>
+            <p>Foram só três dias, mas pareceram uma vida inteira cabendo num fim de semana. A estrada com chuva no vidro, as luzes do evento, os carros passando e eu, sinceramente, prestando mais atenção em você do que em qualquer outra coisa. As fotos tortas no espelho, as caretas, o seu bico de sempre, as manhãs sem pressa com você do meu lado.</p>
+            <p>Tem gente que vive esperando os grandes momentos. Eu descobri que o que eu mais gosto são os pequenos: o seu riso no meio da conversa, o jeito que você encosta em mim, o silêncio bom de quando a gente só está junto.</p>
+            <p>Obrigado por cada minuto. Por ser casa, mesmo longe de casa. Por fazer qualquer lugar virar nosso.</p>
+            <p>Se eu pudesse, voltava para esses três dias quantas vezes fosse preciso. Mas, no fundo, o que eu quero mesmo é viver muitos outros com você.</p>
+            <figure class="letter__photo">
+              <img src="assets/images/carta/carta-foto.jpg" width="600" height="450" loading="lazy" alt="Nós dois no carro, a foto que abre a nossa história.">
+            </figure>
+            <p class="letter__signature">Com carinho, Kaiky.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         6. TELA FINAL — CÉU ESTRELADO
+         ========================================================= -->
+    <section id="final" class="section finale" aria-labelledby="final-titulo">
+      <canvas class="finale__sky" aria-hidden="true"></canvas>
+      <div class="finale__haze" aria-hidden="true"></div>
+      <div class="finale__cascade" aria-hidden="true"></div>
+
+      <div class="finale__inner">
+        <p class="finale__kicker reveal">e, por fim,</p>
+        <h2 id="final-titulo" class="finale__title reveal">Debaixo do mesmo céu</h2>
+        <p class="finale__text reveal">De todas as estrelas lá em cima, nenhuma brilhou tanto quanto aqueles três dias com você.</p>
+
+        <ul class="finale__photos">
+          <li class="star-photo"><img src="assets/images/final/final-01.jpg" width="800" height="600" loading="lazy" alt="Nós dois no carro."></li>
+          <li class="star-photo"><img src="assets/images/final/final-02.jpg" width="600" height="800" loading="lazy" alt="Você fazendo bico, encostada em mim."></li>
+          <li class="star-photo"><img src="assets/images/final/final-03.jpg" width="450" height="800" loading="lazy" alt="Nós dois abraçados no espelho."></li>
+          <li class="star-photo"><img src="assets/images/final/final-04.jpg" width="800" height="450" loading="lazy" alt="Nós dois deitados, abraçados."></li>
+          <li class="star-photo"><img src="assets/images/final/final-05.jpg" width="600" height="800" loading="lazy" alt="Você de boné no evento de carros."></li>
+          <li class="star-photo"><img src="assets/images/final/final-06.jpg" width="450" height="800" loading="lazy" alt="Manhã na cama, juntinhos."></li>
+        </ul>
+
+        <p class="finale__closing reveal">Obrigado por ser o meu pedacinho favorito do mundo.</p>
+
+        <div class="finale__actions reveal">
+          <button type="button" class="btn btn--ghost" id="replay-finale">Ver as estrelas de novo</button>
+          <a class="btn btn--ghost" href="#abertura">Voltar ao início</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Um pedacinho de nós · feito à mão, com carinho</p>
+  </footer>
+
+  <!-- =========================================================
+       MÚSICA DE FUNDO
+       Coloque o arquivo em assets/audio/musica.mp3
+       ========================================================= -->
+  <div class="music" id="music" data-state="paused">
+    <audio id="bg-music" src="assets/audio/musica.mp3" preload="none" loop></audio>
+    <button type="button" class="music__toggle" id="music-toggle" aria-label="Tocar música" aria-pressed="false">
+      <svg class="music__icon music__icon--note" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5a2.5 2.5 0 1 1-2.5-2.5c.55 0 1.05.18 1.5.48V6.2l11-2.2v11.5a2.5 2.5 0 1 1-2.5-2.5c.55 0 1.05.18 1.5.48V7.4L9 9.2z" fill="currentColor"/></svg>
+      <span class="music__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+    <label class="music__volume">
+      <span class="visually-hidden">Volume da música</span>
+      <input type="range" id="music-volume" min="0" max="1" step="0.05" value="0.6">
+    </label>
+    <p class="music__toast" id="music-toast" role="status" aria-live="polite"></p>
+  </div>
+
+  <!-- =========================================================
+       VISUALIZADOR DE FOTOS (lightbox)
+       ========================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de fotos" hidden>
+    <button type="button" class="lightbox__btn lightbox__close" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+    <button type="button" class="lightbox__btn lightbox__prev" aria-label="Foto anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__btn lightbox__next" aria-label="Próxima foto">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <p class="lightbox__counter" aria-live="polite"></p>
+  </div>
+
+  <!-- =========================================================
+       PLAYER DE VÍDEO
+       ========================================================= -->
+  <div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Vídeo" hidden>
+    <button type="button" class="lightbox__btn video-modal__close" aria-label="Fechar vídeo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+    <div class="video-modal__frame">
+      <video class="video-modal__player" controls playsinline preload="metadata"></video>
+      <p class="video-modal__title"></p>
+    </div>
+  </div>
+
+  <!-- Formas SVG reutilizadas (pétala) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="petal-grad" cx="35%" cy="30%" r="80%">
+        <stop offset="0" stop-color="#b3354a"/>
+        <stop offset=".55" stop-color="#7d1a2b"/>
+        <stop offset="1" stop-color="#4a0d18"/>
+      </radialGradient>
+      <symbol id="petal-shape" viewBox="0 0 60 80">
+        <path d="M30 78C12 66 2 48 4 30 6 13 18 2 30 2s24 11 26 28c2 18-8 36-26 48z" fill="url(#petal-grad)"/>
+        <path d="M30 76C26 56 24 34 28 8" fill="none" stroke="#2b0710" stroke-opacity=".25" stroke-width="1"/>
+        <path d="M14 20c4-8 10-12 16-13" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <script src="js/animations.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/letter.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

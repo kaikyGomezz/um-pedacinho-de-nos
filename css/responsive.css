@@ -1,0 +1,95 @@
+/* ==========================================================================
+   Um pedacinho de nós — adaptação para celulares, tablets e computadores
+   ========================================================================== */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .moment, .moment--right { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 1.6rem; }
+  .moment--right .moment__photo { order: 0; }
+  .moment__text, .moment--right .moment__text { justify-self: center; text-align: center; max-width: 32rem; }
+  .moment__photo { max-width: 30rem; }
+  .moment__photo--tall { max-width: 20rem; }
+  .anim .reveal--page, .anim .moment--right .reveal--page { transform-origin: 50% 0%; rotate: x 18deg; translate: 0 40px; }
+  .anim .reveal--page.is-visible { rotate: x 0deg; translate: 0 0; }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  :root { --nav-h: 52px; }
+  body { font-size: 1rem; }
+
+  .site-nav { gap: .6rem; padding: 0 .8rem; }
+  .site-nav__list { gap: 1.1rem; padding-right: .4rem; mask-image: linear-gradient(90deg, #000 85%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .site-nav__list a { font-size: .66rem; letter-spacing: .16em; }
+
+  .intro__eyebrow { letter-spacing: .4em; }
+  .intro__title { font-size: clamp(2.9rem, 15vw, 4.2rem); }
+  .btn { padding: .9rem 1.5rem; font-size: .72rem; letter-spacing: .18em; }
+
+  .section { padding-left: 1.1rem; padding-right: 1.1rem; }
+  .story__day-title::before, .story__day-title::after { width: 2.5rem; }
+  .moment { margin-bottom: 3.5rem; }
+  .moment__photo { padding: .5rem; }
+  .moment__photo::before, .moment__photo::after { width: 24px; height: 24px; }
+  .moment__photo--tall { max-width: 17rem; }
+  .moment__pair { gap: .8rem; }
+  .moment__pair .moment__photo { max-width: none; }
+  .moment__pair .moment__photo:nth-child(2) { transform: rotate(1.8deg) translateY(1rem); }
+
+  .gallery__filters { margin-top: -1.5rem; margin-bottom: 2.4rem; }
+  .gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem .9rem; }
+  .polaroid a { padding: .45rem .45rem 0; }
+  .polaroid__caption { font-size: 1.2rem; padding: .55rem .2rem .7rem; }
+
+  .videos__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+  .video-card__play { width: 46px; height: 46px; margin: -23px 0 0 -23px; }
+  .video-card__meta { padding: .7rem .7rem .6rem; flex-direction: column; align-items: flex-start; gap: .1rem; }
+  .video-card__meta strong { font-size: 1.05rem; }
+
+  .lightbox { grid-template-columns: 1fr; padding-left: .6rem; padding-right: .6rem; }
+  .lightbox__prev, .lightbox__next { position: absolute; bottom: calc(1rem + var(--safe-bottom)); z-index: 2; }
+  .lightbox__prev { left: 1rem; }
+  .lightbox__next { right: 1rem; }
+  .lightbox__img { max-height: calc(100svh - 11rem); border-width: 6px; }
+  .lightbox__caption { font-size: 1.1rem; padding: 0 3.5rem; }
+
+  .envelope__seal { width: 46px; height: 46px; margin: -23px 0 0 -23px; font-size: 1.5rem; }
+  .letter-ready .letter { width: calc(100vw - 1.2rem); max-height: calc(100svh - 1.2rem); }
+
+  .finale__photos { gap: .9rem .7rem; }
+  .star-photo { width: calc(33.333% - .7rem); padding: .3rem .3rem .9rem; }
+  .star-photo:nth-child(n) { --y: 0px; }
+  .star-photo:nth-child(even) { --y: .9rem; }
+
+  .music__volume input { width: 80px; }
+}
+
+/* Telas muito pequenas */
+@media (max-width: 360px) {
+  .gallery__grid { grid-template-columns: 1fr; }
+  .star-photo { width: calc(50% - .7rem); }
+}
+
+/* Celular deitado */
+@media (max-height: 500px) and (orientation: landscape) {
+  .intro__phrase { margin: 1rem auto 1.4rem; }
+  .intro__title { font-size: clamp(2.4rem, 8vw, 3.6rem); }
+  .lightbox__img { max-height: calc(100svh - 5rem); }
+  .lightbox__caption { display: none; }
+  .video-modal__player { max-height: calc(100svh - 4rem); }
+}
+
+/* Telas grandes */
+@media (min-width: 1400px) {
+  .moment__photo { max-width: 38rem; }
+  .moment__photo--tall { max-width: 25rem; }
+}
+
+/* Dispositivos de toque: sem efeitos de hover "presos" */
+@media (hover: none) {
+  .polaroid a:hover { transform: rotate(var(--tilt)); }
+  .js .envelope:not(.is-open):hover { transform: none; }
+  .music__volume { width: 0; }
+  .music:hover .music__volume { width: 0; padding: 0; }
+  .music.is-expanded .music__volume { width: 104px; padding: 0 .7rem 0 .5rem; }
+}
