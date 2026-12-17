@@ -13,6 +13,10 @@
   .anim .reveal--page.is-visible { rotate: x 0deg; translate: 0 0; }
 }
 
+@media (max-width: 900px) and (min-width: 601px) {
+  .reel { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 /* Celulares */
 @media (max-width: 600px) {
   :root { --nav-h: 52px; }
@@ -36,6 +40,9 @@
   .moment__pair .moment__photo { max-width: none; }
   .moment__pair .moment__photo:nth-child(2) { transform: rotate(1.8deg) translateY(1rem); }
 
+  .reel { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem .8rem; }
+  .reel__clip { padding: .35rem .35rem 1rem; }
+  .reel__clip:last-child { grid-column: 1 / -1; width: 50%; justify-self: center; }
   .gallery__filters { margin-top: -1.5rem; margin-bottom: 2.4rem; }
   .gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem .9rem; }
   .polaroid a { padding: .45rem .45rem 0; }

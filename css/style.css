@@ -747,3 +747,32 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 /* Trava a rolagem do fundo quando um visualizador está aberto */
 html.modal-open, html.modal-open body { overflow: hidden; }
+
+/* Fita de vídeos do evento dentro da "Nossa história" */
+.moment--reel { grid-template-columns: 1fr; justify-items: center; }
+.reel {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(.8rem, 2vw, 1.4rem);
+  width: min(100%, 64rem);
+}
+.reel__clip {
+  margin: 0;
+  padding: .45rem .45rem 1.3rem;
+  background: #fbf7ef;
+  box-shadow: var(--shadow-photo);
+  transform: rotate(-1.5deg);
+}
+.reel__clip:nth-child(2n) { transform: rotate(1.6deg) translateY(.8rem); }
+.reel__clip:nth-child(3) { transform: rotate(-.4deg) translateY(-.4rem); }
+.reel__clip video { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #2a201a; }
+
+/* Prévia automática (sem som) nas miniaturas de vídeo */
+.video-card__preview {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; opacity: 0;
+  transition: opacity .9s var(--ease-out);
+  filter: brightness(.9);
+}
+.video-card a.is-previewing .video-card__preview { opacity: 1; }
+.video-card a.is-previewing .video-card__play { opacity: .75; }

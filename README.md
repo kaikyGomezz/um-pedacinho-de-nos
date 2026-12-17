@@ -30,7 +30,7 @@ Está pronto para ser publicado no **GitHub Pages**.
 | **Abertura** | Fundo champanhe, pétala de rosa atravessando a tela, título surgindo aos poucos, luz que "acende" e botão "Entrar na nossa história" com transição suave. |
 | **Nossa história** | Subtítulo "Três dias que ficaram na minha memória." Fotos e textos em ordem cronológica, divididos em *Primeiro, Segundo e Terceiro dia* (sem datas), entrando como páginas de um álbum ao rolar. |
 | **Cantinho das fotos** | Galeria em estilo polaroid com filtros (Todas / Nós dois / Evento de carros), ampliação ao clicar e navegação por setas, teclado ou deslizando o dedo. |
-| **Em movimento** | Miniaturas dos vídeos; ao tocar, o vídeo abre em um player com controles nativos. A música pausa sozinha enquanto o vídeo toca. |
+| **Em movimento** | Miniaturas dos vídeos que começam a tocar sozinhas, sem som, quando aparecem na tela; ao tocar, o vídeo abre em um player com controles nativos. A música pausa sozinha enquanto o vídeo toca. |
 | **Uma carta para você** | Envelope fechado com selo de cera. Ao tocar: a aba abre, a folha sai do envelope, se expande na tela e o texto aparece aos poucos. |
 | **Nosso céu (final)** | Céu noturno realista em canvas: milhares de estrelas com profundidade, Via Láctea, estrelas piscando em intensidades diferentes e estrelas cadentes. As fotos surgem uma a uma e corações/emojis caem em cascata, delicadamente. |
 | **Música** | Botão redondo no canto inferior direito (ícone de nota) para tocar/pausar e controle de volume. Começa após o clique em "Entrar". |
@@ -209,27 +209,30 @@ Substitua apenas se quiser outra versão (por exemplo, a foto original em maior 
 | Arquivo | Onde aparece | Conteúdo atual |
 |---|---|---|
 | `assets/audio/musica.mp3` | Música de fundo | **FALTANDO — adicione a música escolhida** |
-| `assets/images/nossa-historia/momento-01.jpg` | História · 1º dia | Selfie no carro, à noite |
-| `assets/images/nossa-historia/momento-02.jpg` | História · 1º dia | Deitados, luz baixa |
-| `assets/images/nossa-historia/momento-03.jpg` | História · 2º dia | Manhã na cama |
-| `assets/images/nossa-historia/momento-04.jpg` | História · 2º dia | Espelho (1) |
-| `assets/images/nossa-historia/momento-05.jpg` | História · 2º dia | Espelho (2) |
-| `assets/images/nossa-historia/momento-06.jpg` | História · 2º dia | Painel do carro com chuva |
-| `assets/images/nossa-historia/momento-07.jpg` | História · 2º dia | Selfie no evento (parede rosada) |
-| `assets/images/nossa-historia/momento-08.jpg` | História · 2º dia | Ela de boné, globos espelhados |
-| `assets/videos/video-02.mp4` / `video-01.mp4` | História · 3º dia (clipes mudos) | Lanche chegando / deitados |
-| `assets/images/galeria/nos-01.jpg` … `nos-05.jpg` | Galeria · Nós dois | Carro, cama (noite), cama (manhã), espelho 1, espelho 2 |
+| `assets/images/nossa-historia/momento-01.jpg` | História · 1º dia | Espelho (1) |
+| `assets/images/nossa-historia/momento-02.jpg` | História · 1º dia | Espelho (2) |
+| `assets/images/nossa-historia/momento-03.jpg` | História · 1º dia | Painel do carro com chuva |
+| `assets/images/nossa-historia/momento-04.jpg` | História · 1º dia | Selfie no evento (parede rosada) |
+| `assets/images/nossa-historia/momento-05.jpg` | História · 1º dia | Ela de boné, globos espelhados |
+| `video-03`, `05`, `06`, `04`, `07` | História · 1º dia (fita de vídeos do evento) | Vídeos do evento de carros |
+| `assets/images/nossa-historia/momento-06.jpg` | História · 2º dia | Manhã na cama |
+| `assets/videos/video-02.mp4` | História · 2º dia | Chegando com água e comida |
+| `assets/images/nossa-historia/momento-07.jpg` | História · 2º dia | Deitados, luz baixa |
+| `assets/videos/video-01.mp4` | História · 3º dia | Deitado no ombro dela |
+| `assets/images/nossa-historia/momento-08.jpg` | História · 3º dia (última) | Selfie no carro |
+| `assets/images/galeria/nos-01.jpg` … `nos-05.jpg` | Galeria · Nós dois | Carro, cama (luz baixa), cama (manhã), espelho 1, espelho 2 (exibidas em ordem cronológica) |
 | `assets/images/evento-carros/evento-01.jpg` … `evento-03.jpg` | Galeria · Evento | Painel com chuva, selfie no evento, boné e globos |
 | `assets/images/evento-carros/evento-04.jpg` … `evento-06.jpg` | Galeria · Evento | Quadros extraídos dos vídeos do evento (ela na arquibancada, a pista, ela com as luzes) |
 | `assets/images/carta/carta-foto.jpg` | Polaroid no fim da carta | Selfie no carro |
-| `assets/images/final/final-01.jpg` … `final-06.jpg` | Céu estrelado | 6 fotos do casal |
+| `assets/images/final/final-01.jpg` … `final-06.jpg` | Céu estrelado | Espelho, evento, boné, manhã, luz baixa, carro |
 | `assets/videos/video-01.mp4` … `video-07.mp4` | Seção de vídeos | Os 7 vídeos enviados |
 | `assets/videos/posters/video-01.jpg` … `video-07.jpg` | Miniaturas dos vídeos | Quadros dos próprios vídeos |
 
-> **Confira a ordem cronológica.** A ordem da história foi deduzida pelas roupas e pelos lugares das fotos
-> (1º dia: carro e primeira noite · 2º dia: manhã, espelho, ida ao evento e evento · 3º dia: os dois clipes de vídeo).
-> Se algo aconteceu em outra ordem, basta mover os blocos `<article class="moment">` no `index.html`
-> ou trocar os arquivos `momento-0X.jpg` entre si.
+> **Ordem cronológica confirmada por você:**
+> 1º dia: espelho → a caminho (chuva) → evento (selfie, boné, vídeos do evento) ·
+> 2º dia: manhã na cama → água e comida → noite com luz baixa ·
+> 3º dia: deitado no ombro → selfie no carro (a última).
+> Para mudar, mova os blocos `<article class="moment">` no `index.html`.
 
 ---
 

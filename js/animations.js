@@ -68,6 +68,61 @@
   }
 
   /* ------------------------------------------------------------------
+     2b. Miniaturas da seção de vídeos tocam sozinhas (sem som) na tela
+     ------------------------------------------------------------------ */
+  function initCardPreviews() {
+    var cards = document.querySelectorAll('.video-card a[data-video]');
+    if (!cards.length || !hasIO || NS.reducedMotion()) return;
+
+    function ensureVideo(a) {
+      var v = a.querySelector('.video-card__preview');
+      if (v) return v;
+      v = document.createElement('video');
+      v.className = 'video-card__preview';
+      v.muted = true;
+      v.loop = true;
+      v.playsInline = true;
+      v.setAttribute('muted', '');
+      v.setAttribute('playsinline', '');
+      v.setAttribute('aria-hidden', 'true');
+      v.preload = 'auto';
+      var img = a.querySelector('img');
+      if (img) v.poster = img.getAttribute('src');
+      v.src = a.getAttribute('href');
+      a.insertBefore(v, a.querySelector('.video-card__play'));
+      return v;
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var a = entry.target;
+        if (entry.isIntersecting) {
+          var v = ensureVideo(a);
+          var p = v.play();
+          var ok = function () { a.classList.add('is-previewing'); };
+          if (p && p.then) p.then(ok).catch(function () { /* economia de energia: fica a miniatura */ });
+          else ok();
+        } else {
+          var v2 = a.querySelector('.video-card__preview');
+          if (v2) v2.pause();
+        }
+      });
+    }, { threshold: 0.45 });
+    cards.forEach(function (a) { io.observe(a); });
+
+    // Enquanto um vídeo com som está aberto, as prévias ficam pausadas
+    document.addEventListener('pedacinho:media-start', function () {
+      document.querySelectorAll('.video-card__preview, .story-clip').forEach(function (v) { v.pause(); });
+    });
+    document.addEventListener('pedacinho:media-end', function () {
+      document.querySelectorAll('.video-card__preview').forEach(function (v) {
+        var r = v.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < window.innerHeight) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------
      3. Céu estrelado
      ------------------------------------------------------------------ */
   function rand(a, b) { return a + Math.random() * (b - a); }
@@ -414,6 +469,7 @@
   function init() {
     initReveal();
     initStoryClips();
+    initCardPreviews();
     initFinale();
   }
 
