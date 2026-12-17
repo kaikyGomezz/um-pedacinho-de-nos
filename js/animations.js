@@ -44,8 +44,6 @@
     var clips = document.querySelectorAll('.story-clip');
     if (!clips.length) return;
 
-    if (NS.reducedMotion() || !hasIO) return; // mantém os controles nativos
-
     clips.forEach(function (video) {
       video.removeAttribute('controls');
       video.controls = false;
@@ -61,6 +59,9 @@
       // garante que os controles não voltem (alguns navegadores os reativam)
       video.addEventListener('play', function () { if (video.controls) video.controls = false; });
     });
+
+    // Movimento reduzido: não toca sozinho — só ao tocar no vídeo
+    if (NS.reducedMotion() || !hasIO) return;
 
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
@@ -331,7 +332,11 @@
     { ch: '\uD83C\uDF39', cls: 'drift--emoji' },   // 🌹
     { ch: '\u2728', cls: 'drift--emoji' },         // ✨
     { ch: '\u2764\uFE0F', cls: 'drift--emoji' },   // ❤️
-    { ch: '\uD83D\uDCAB', cls: 'drift--emoji' }    // 💫
+    { ch: '\uD83D\uDCAB', cls: 'drift--emoji' },   // 💫
+    { ch: 'K', cls: 'drift--letter', big: true },
+    { ch: 'J', cls: 'drift--letter', big: true },
+    { ch: 'K', cls: 'drift--letter drift--wine', big: true },
+    { ch: 'J', cls: 'drift--letter drift--wine', big: true }
   ];
 
   function Cascade(container) {
@@ -345,7 +350,7 @@
     var span = document.createElement('span');
     span.className = 'drift ' + item.cls;
     span.textContent = item.ch;
-    var size = rand(12, 26);
+    var size = item.big ? rand(26, 40) : rand(12, 26);
     span.style.setProperty('--size', size.toFixed(0) + 'px');
     span.style.left = rand(2, 96).toFixed(2) + '%';
     this.el.appendChild(span);

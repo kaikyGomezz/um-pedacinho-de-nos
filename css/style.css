@@ -176,15 +176,17 @@ ul { list-style: none; margin: 0; padding: 0; }
 .no-js .site-nav { position: sticky; top: 0; }
 .site-nav__brand { display: grid; place-items: center; flex: none; min-width: 44px; height: 44px; text-decoration: none; }
 .monogram {
-  display: inline-flex; align-items: baseline; gap: .05em;
-  font-family: var(--serif); font-size: 1.15rem; font-weight: 500; letter-spacing: .04em; line-height: 1;
+  display: inline-flex; align-items: center;
+  font-family: var(--script); font-size: 1.55rem; font-weight: 400; line-height: 1;
   color: var(--champagne);
-  padding: .38rem .55rem .32rem;
-  border: 1px solid rgba(185,149,96,.55);
-  border-radius: 999px;
+  padding: 0 .9rem 0 .1rem;
+  margin-top: -.2rem;
+  border-right: 1px solid rgba(185,149,96,.35);
+  text-shadow: 0 0 18px rgba(216,189,138,.18);
+  white-space: nowrap;
 }
-.monogram__amp { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1em; color: var(--gold-soft); margin: 0 .12em; }
-.site-nav__brand:hover .monogram { border-color: var(--gold-soft); }
+.monogram__amp { font-family: var(--serif); font-style: italic; font-size: .55em; color: var(--gold-soft); margin: 0 .18em 0 .1em; transform: translateY(.04em); }
+.site-nav__brand:hover .monogram { color: #fff6e6; }
 .site-nav__list { display: flex; gap: clamp(.9rem, 2.5vw, 2rem); margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .site-nav__list::-webkit-scrollbar { display: none; }
 .site-nav__list a {
@@ -697,6 +699,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .drift--gold { color: var(--gold-soft); text-shadow: 0 0 10px rgba(216,189,138,.5); }
 .drift--emoji { text-shadow: none; }
+.drift--letter { font-family: var(--script); color: var(--gold-soft); text-shadow: 0 0 14px rgba(216,189,138,.45); }
+.drift--letter.drift--wine { color: #c04a5e; text-shadow: 0 0 14px rgba(192,74,94,.4); }
 
 /* ---------- Rodapé ---------- */
 .site-footer {
