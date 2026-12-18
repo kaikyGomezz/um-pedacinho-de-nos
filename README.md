@@ -29,7 +29,7 @@ Está pronto para ser publicado no **GitHub Pages**.
 |---|---|
 | **Abertura** | Fundo champanhe, pétala de rosa atravessando a tela, título surgindo aos poucos, luz que "acende" e botão "Entrar na nossa história" com transição suave. |
 | **Nossa história** | Subtítulo "Três dias que ficaram na minha memória." Fotos e textos em ordem cronológica, divididos em *Primeiro, Segundo e Terceiro dia* (sem datas), entrando como páginas de um álbum ao rolar. |
-| **Cantinho das fotos** | Galeria em estilo polaroid com filtros (Todas / Nós dois / Evento de carros), ampliação ao clicar e navegação por setas, teclado ou deslizando o dedo. |
+| **Cantinho das fotos** | Galeria em estilo polaroid com filtros (Todas / Nós dois), ampliação ao clicar e navegação por setas, teclado ou deslizando o dedo. |
 | **Em movimento** | Miniaturas dos vídeos que começam a tocar sozinhas, sem som, quando aparecem na tela; ao tocar, o vídeo abre em um player com controles nativos. A música pausa sozinha enquanto o vídeo toca. |
 | **Uma carta para você** | Envelope fechado com selo de cera. Ao tocar: a aba abre, a folha sai do envelope, se expande na tela e o texto aparece aos poucos. |
 | **Nosso céu (final)** | Céu noturno realista em canvas: milhares de estrelas com profundidade, Via Láctea, estrelas piscando em intensidades diferentes e estrelas cadentes. As fotos surgem uma a uma e corações/emojis caem em cascata, delicadamente. |
