@@ -765,9 +765,9 @@ html.modal-open, html.modal-open body { overflow: hidden; }
 .moment--reel { grid-template-columns: 1fr; justify-items: center; }
 .reel {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(.8rem, 2vw, 1.4rem);
-  width: min(100%, 64rem);
+  width: min(100%, 54rem);
 }
 .reel__clip {
   margin: 0;

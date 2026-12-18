@@ -80,7 +80,7 @@ faz cada parágrafo aparecer em sequência (`--i` × 0,32 s). Fechar faz o camin
 - Fotos: orientação corrigida, redimensionadas (1400/1600/800/600 px), JPEG progressivo ~80%, **sem EXIF** (sem localização).
 - Vídeos: HEVC/H.264 `.mov` → MP4 H.264 High/AAC, máx. 720 px de largura, 30 fps, CRF 25, `+faststart` (começa a tocar antes de baixar tudo), **sem metadados**.
 - Miniaturas: quadro em 0,8 s, 540 px.
-- Fotos `evento-04` a `evento-06` são quadros reais extraídos dos vídeos do evento.
+- Fotos `evento-04` e `evento-05` são quadros reais extraídos dos vídeos do evento.
 
 ## Compatibilidade
 

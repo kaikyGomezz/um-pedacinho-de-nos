@@ -60,7 +60,7 @@ um-pedacinho-de-nos/
 │   ├── images/
 │   │   ├── nossa-historia/     ← momento-01.jpg … momento-08.jpg
 │   │   ├── galeria/            ← nos-01.jpg … nos-05.jpg
-│   │   ├── evento-carros/      ← evento-01.jpg … evento-06.jpg
+│   │   ├── evento-carros/      ← evento-01.jpg … evento-05.jpg
 │   │   ├── carta/              ← carta-foto.jpg
 │   │   └── final/              ← final-01.jpg … final-06.jpg
 │   ├── videos/
@@ -181,7 +181,7 @@ ffmpeg -ss 0.8 -i video-08.mp4 -frames:v 1 -vf scale=540:-2 -q:v 4 posters/video
 Sem FFmpeg, o app gratuito [HandBrake](https://handbrake.fr) faz o mesmo (preset *Fast 720p30*).
 
 > O GitHub recusa arquivos acima de **100 MB** e recomenda manter o repositório abaixo de 1 GB.
-> Os 7 vídeos atuais somam cerca de 11 MB.
+> Os vídeos atuais somam cerca de 16 MB.
 
 ### Adicionar um vídeo
 Copie um bloco `<li class="video-card reveal">…</li>` dentro de `<ul class="videos__grid">` e ajuste o `href`,
@@ -228,10 +228,10 @@ Substitua apenas se quiser outra versão (por exemplo, a foto original em maior 
 | `assets/images/nossa-historia/momento-08.jpg` | História · 3º dia (última) | Selfie no carro |
 | `assets/images/galeria/nos-01.jpg` … `nos-05.jpg` | Galeria · Nós dois | Carro, cama (manhã, abraçados), cama (manhã), espelho 1, espelho 2 (exibidas em ordem cronológica) |
 | `assets/images/evento-carros/evento-01.jpg` … `evento-03.jpg` | Galeria · Evento | Painel com chuva, selfie no evento, boné e globos |
-| `assets/images/evento-carros/evento-04.jpg` … `evento-06.jpg` | Galeria · Evento | Quadros extraídos dos vídeos do evento (ela na arquibancada, a pista, ela com as luzes) |
+| `assets/images/evento-carros/evento-04.jpg` e `evento-05.jpg` | Galeria · Evento | Quadros extraídos dos vídeos do evento (ela na arquibancada, a pista) |
 | `assets/images/carta/carta-foto.jpg` | Polaroid no fim da carta | Selfie no carro |
 | `assets/images/final/final-01.jpg` … `final-06.jpg` | Céu estrelado | Espelho, evento, boné, manhã, luz baixa, carro |
-| `assets/videos/video-01.mp4` … `video-07.mp4` | Seção de vídeos | Os 7 vídeos enviados |
+| `assets/videos/video-01.mp4` … `video-07.mp4` | Seção de vídeos | Os vídeos enviados |
 | `assets/videos/posters/video-01.jpg` … `video-07.jpg` | Miniaturas dos vídeos | Quadros dos próprios vídeos |
 
 > **Ordem cronológica confirmada por você:**
