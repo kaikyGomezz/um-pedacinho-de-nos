@@ -3,7 +3,7 @@
    - Sem som: o vídeo não tem faixa de áudio e fica sempre mudo
    - Escurece no começo e no fim (fade já gravado no próprio vídeo)
    - Ao terminar, fica um instante no preto com "K & J" e recomeça
-   - Começa sozinho quando aparece na tela; tocar no vídeo pausa/continua
+   - Começa sozinho quando aparece na tela; não é interativo (não dá pra clicar)
    ========================================================================== */
 (function () {
   'use strict';
@@ -22,6 +22,9 @@
     video.controls = false;
     video.muted = true;
     video.defaultMuted = true;
+    video.setAttribute('disablepictureinpicture', '');
+    video.setAttribute('disableremoteplayback', '');
+    video.setAttribute('tabindex', '-1');
     video.loop = false; // o recomeço é feito por aqui, depois da tela preta
 
     var visible = false;
@@ -42,10 +45,6 @@
       if (visible) play();
     }
 
-    video.addEventListener('click', function () {
-      if (holdTimer) return;
-      if (video.paused) play(); else video.pause();
-    });
     video.addEventListener('play', function () { root.classList.remove('is-paused'); if (video.controls) video.controls = false; });
     video.addEventListener('pause', function () { root.classList.add('is-paused'); });
     video.addEventListener('ended', function () {
