@@ -1,85 +1,70 @@
 /* ==========================================================================
    Um pedacinho de nós — vídeo de encerramento (tela final)
-   - Começa sozinho, sem som, quando aparece na tela
-   - "Assistir com som" recomeça do início com áudio e pausa a música
-   - Tocar no vídeo pausa/continua (sem barra de controles nativa)
+   - Sem som: o vídeo não tem faixa de áudio e fica sempre mudo
+   - Escurece no começo e no fim (fade já gravado no próprio vídeo)
+   - Ao terminar, fica um instante no preto com "K & J" e recomeça
+   - Começa sozinho quando aparece na tela; tocar no vídeo pausa/continua
    ========================================================================== */
 (function () {
   'use strict';
 
   var NS = (window.Pedacinho = window.Pedacinho || {});
+  var BLACK_HOLD = 2600; // ms no preto antes de recomeçar
 
   function init() {
     var root = document.getElementById('ending');
     var video = document.getElementById('ending-video');
-    var soundBtn = document.getElementById('ending-sound');
     var bar = root && root.querySelector('.ending__bar i');
-    if (!root || !video || !soundBtn) return;
+    if (!root || !video) return;
 
     root.classList.add('ending-ready');
     video.removeAttribute('controls');
     video.controls = false;
     video.muted = true;
-    video.setAttribute('muted', '');
-    video.loop = true;
-    soundBtn.hidden = false;
+    video.defaultMuted = true;
+    video.loop = false; // o recomeço é feito por aqui, depois da tela preta
 
-    var withSound = false;
+    var visible = false;
+    var holdTimer = null;
     var reduce = function () { return NS.reducedMotion && NS.reducedMotion(); };
 
     function play() {
       if (video.preload !== 'auto') video.preload = 'auto';
+      video.muted = true;
       var p = video.play();
       if (p && p.catch) p.catch(function () { root.classList.add('is-paused'); });
     }
 
-    function stopSound() {
-      if (!withSound) return;
-      withSound = false;
-      video.muted = true;
-      video.loop = true;
-      root.classList.remove('has-sound');
-      document.dispatchEvent(new CustomEvent('pedacinho:media-end'));
+    function restart() {
+      holdTimer = null;
+      root.classList.remove('is-black');
+      video.currentTime = 0;
+      if (visible) play();
     }
 
-    soundBtn.addEventListener('click', function (e) {
-      e.stopPropagation();
-      withSound = true;
-      root.classList.add('has-sound');
-      document.dispatchEvent(new CustomEvent('pedacinho:media-start'));
-      video.loop = false;
-      video.currentTime = 0;
-      video.muted = false;
-      play();
-    });
-
     video.addEventListener('click', function () {
+      if (holdTimer) return;
       if (video.paused) play(); else video.pause();
     });
     video.addEventListener('play', function () { root.classList.remove('is-paused'); if (video.controls) video.controls = false; });
     video.addEventListener('pause', function () { root.classList.add('is-paused'); });
     video.addEventListener('ended', function () {
-      stopSound();
-      video.currentTime = 0;
-      play();
+      root.classList.add('is-black');
+      clearTimeout(holdTimer);
+      holdTimer = setTimeout(restart, BLACK_HOLD);
     });
     video.addEventListener('timeupdate', function () {
       if (bar && video.duration) bar.style.transform = 'scaleX(' + (video.currentTime / video.duration) + ')';
     });
 
-    // Outro vídeo/áudio começou: este volta a ficar mudo
-    document.addEventListener('pedacinho:media-start', function () {
-      if (!withSound) video.pause();
-    });
-
     if (!('IntersectionObserver' in window)) return;
     new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          if (!reduce() || withSound) play();
+        visible = entry.isIntersecting;
+        if (visible) {
+          if (!reduce() && !holdTimer) play();
         } else {
           video.pause();
-          stopSound();
         }
       });
     }, { threshold: 0.4 }).observe(video);
