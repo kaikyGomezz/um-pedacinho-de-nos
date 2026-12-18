@@ -915,3 +915,39 @@ html.modal-open, html.modal-open body { overflow: hidden; }
 .voice audio { width: 100%; margin-top: .6rem; }
 .letter__love { font-family: var(--script) !important; font-size: clamp(2rem, 6vw, 2.5rem) !important; color: var(--wine); text-align: center; margin: 1.6rem 0 .4rem !important; }
 @media (prefers-reduced-motion: reduce) { .voice__play::before { animation: none; } }
+
+/* ==========================================================================
+   Vídeo de encerramento (tela final)
+   ========================================================================== */
+.ending { margin: 1rem auto 3.5rem; max-width: 22rem; }
+.ending__kicker { margin: 0 0 1.2rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.15rem, 3.2vw, 1.35rem); color: rgba(238,240,247,.78); }
+.ending__frame {
+  position: relative; overflow: hidden;
+  border-radius: 14px;
+  aspect-ratio: 9 / 16;
+  background: #05070d;
+  box-shadow: 0 0 0 1px rgba(216,189,138,.35), 0 0 60px -12px rgba(190,205,255,.35), 0 40px 80px -30px rgba(0,0,0,.95);
+}
+.ending__frame::after { /* vinheta de cinema */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(120% 80% at 50% 45%, transparent 55%, rgba(0,0,0,.55));
+}
+.ending__video { width: 100%; height: 100%; object-fit: cover; cursor: pointer; }
+.ending__sound {
+  position: absolute; left: 50%; bottom: 1.1rem; z-index: 2; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .65rem 1.1rem;
+  border-radius: 999px; border: 1px solid rgba(242,229,208,.5);
+  background: rgba(18,14,12,.55);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  color: var(--champagne);
+  font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap;
+  transition: opacity .5s, transform .5s var(--ease-out);
+}
+.ending__sound svg { width: 18px; height: 18px; }
+.ending.has-sound .ending__sound { opacity: 0; pointer-events: none; transform: translateX(-50%) translateY(8px); }
+.ending__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; z-index: 2; background: rgba(255,255,255,.12); }
+.ending__bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--wine-2), var(--gold-soft)); transform-origin: 0 50%; transform: scaleX(0); }
+.ending__caption { margin-top: 1.2rem; font-family: var(--script); font-size: clamp(1.9rem, 6vw, 2.4rem); line-height: 1.2; color: var(--gold-soft); }
+.ending:not(.ending-ready) .ending__bar { display: none; }
+.ending__noscript { position: absolute; left: 50%; bottom: 1rem; transform: translateX(-50%); color: var(--champagne); }

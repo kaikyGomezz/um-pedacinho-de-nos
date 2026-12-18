@@ -106,3 +106,5 @@
   .voice__title { font-size: 1.4rem; }
   .voice__play { width: 52px; height: 52px; }
 }
+
+@media (max-width: 600px) { .ending { max-width: 17.5rem; } }
